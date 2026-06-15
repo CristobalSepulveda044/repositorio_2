@@ -8,4 +8,5 @@ elif edad<18:
     print("puedes sacar una licencia estandar")
 elif edad<70:
     print("necesitas una licencia especial")
-          
+elif edad<100:
+    print("no puedes manejar por tu edad avanzada")        
